@@ -151,6 +151,7 @@ select {
 
 .booking-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 8px;
 }
 
@@ -177,6 +178,26 @@ select {
   color: var(--primary);
   font-size: 0.9rem;
   margin: 8px 0 0;
+}
+
+.booking-room-summary {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.booking-room-summary strong {
+  color: var(--text);
+}
+
+.booking-edit-notice {
+  margin: 8px 0 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background: #ffffff;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 0.88rem;
 }
 
 .booking-edit-actions {
